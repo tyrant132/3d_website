@@ -1,3 +1,10 @@
+# This is a clone of dogstudio's official website 
+
+https://dogstudio.co/
+
+# made for learning do recommend changes and more methods and websites so i could learn more
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
